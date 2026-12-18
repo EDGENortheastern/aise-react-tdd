@@ -1,1 +1,64 @@
-/* App-level styles — added as the project grows */
+main {
+  width: 100%;
+  max-width: 480px;
+  padding: 48px 40px;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+label {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--neu-green-5);
+  letter-spacing: 0.02em;
+}
+
+input {
+  width: 100%;
+  padding: 10px 14px;
+  font-family: 'Lato', sans-serif;
+  font-size: 1rem;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+  transition: border-color 0.2s;
+  box-sizing: border-box;
+}
+
+input:focus {
+  border-color: var(--focus);
+}
+
+button {
+  padding: 10px 24px;
+  font-family: 'Lato', sans-serif;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #fff;
+  background: var(--accent);
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s;
+  align-self: flex-start;
+}
+
+button:hover {
+  background: var(--accent-hover);
+}
+
+button:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 3px;
+}
+
+p {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--neu-green-4);
+  min-height: 1.75rem;
+}
